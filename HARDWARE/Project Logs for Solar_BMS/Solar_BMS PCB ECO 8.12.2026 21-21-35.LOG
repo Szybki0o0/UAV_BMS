@@ -1,0 +1,6 @@
+Removed Pin From Net: NetName=VS0 Pin=J3-4
+Removed Pin From Net: NetName=VS0 Pin=J3-5
+Removed Pin From Net: NetName=VS0 Pin=J3-6
+Added Pin To Net: NetName=PACK- Pin=J3-4
+Add Differential Pair: Net(s) Not Found in Differential Pair CAN : Positive Net [CAN_P] & Negative Net [CAN_N] in current PCB document
+Added Member To Class: ClassName=MCU Member=Component U5 STM32G431KBT3

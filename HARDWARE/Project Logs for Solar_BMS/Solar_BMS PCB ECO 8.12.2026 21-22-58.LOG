@@ -1,0 +1,3 @@
+Removed Pin From Net: NetName=VS0 Pin=D1-3
+Added Pin To Net: NetName=PACK- Pin=D1-3
+Add Differential Pair: Net(s) Not Found in Differential Pair CAN : Positive Net [CAN_P] & Negative Net [CAN_N] in current PCB document

@@ -1,0 +1,5 @@
+Removed Pin From Net: NetName=VS0 Pin=C23-2
+Removed Pin From Net: NetName=VS0 Pin=C26-2
+Added Pin To Net: NetName=PACK- Pin=C23-2
+Added Pin To Net: NetName=PACK- Pin=C26-2
+Add Differential Pair: Net(s) Not Found in Differential Pair CAN : Positive Net [CAN_P] & Negative Net [CAN_N] in current PCB document
