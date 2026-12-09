@@ -1,0 +1,24 @@
+Change Component Footprint: Designator=L2 Old Footprint=WE-SPC_4838 New Footprint=INDPM7676X355N
+Change Component Comment : Designator=L2 Old Comment=74408943150 New Comment=DR73-220-R
+Change Managed Component Library Link : Designator=L2 Old VaultGUID=B7D15EC3-160A-466F-A46C-7801FE6295A7 New VaultGUID= Old ItemGUID=A79F5A80-EF92-4E6A-93C6-096E9FD3DB29 New ItemGUID= Old RevisionGUID=D6DEF9D7-DD87-4704-8AD6-4E8911C29A80 New RevisionGUID=
+Change component parameters: Designator = "L2" ("L2"); Footprint = "WE-SPC_4838"; UniqueID = "\IBEOWVBF" ("\IBEOWVBF")
+Change component parameters (AddParameter): Name = "Datasheet Link"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Geometry.Height"; Value = "3.55mm"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer_Name"; Value = "Eaton"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer_Part_Number"; Value = "DR73-220-R"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "TME Electronic Components Part Number"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "TME Electronic Components Price/Stock"; Value = ""; VariantName = "[No Variations]"
+Add Differential Pair: Net(s) Not Found in Differential Pair CAN : Positive Net [CAN_P] & Negative Net [CAN_N] in current PCB document
+Added Member To Class: ClassName=Connectors Member=Component  SWD_POGO_1x5
+Added Member To Class: ClassName=Connectors Member=Component J1 S7B-XH-A(LF)(SN)
+Added Member To Class: ClassName=Connectors Member=Component J3 SM04B-GHS-TB(LF)(SN)
+Added Member To Class: ClassName=Connectors Member=Component J4 HTSW-107-26-S-D
+Added Member To Class: ClassName=Connectors Member=Component J5 XT60PW-F
+Added Member To Class: ClassName=Connectors Member=Component J6 XT60PW-M
+Added Member To Class: ClassName=Connectors Member=Component J7 XT30PW-M
+Added Member To Class: ClassName=Connectors Member=Component R28 Resistor 330R +/-1% 1206 250 mW
+Added Member To Class: ClassName=Connectors Member=Component R29 Resistor 330R +/-1% 1206 250 mW
+Added Member To Class: ClassName=Connectors Member=Component R30 Resistor 330R +/-1% 1206 250 mW
+Added Member To Class: ClassName=Connectors Member=Component R31 Resistor 330R +/-1% 1206 250 mW
+Added Member To Class: ClassName=Connectors Member=Component R32 Resistor 330R +/-1% 1206 250 mW
+Added Member To Class: ClassName=Connectors Member=Component R33 Resistor 330R +/-1% 1206 250 mW
